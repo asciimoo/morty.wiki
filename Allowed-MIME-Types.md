@@ -37,7 +37,7 @@ Security risk if it can be included in web page directly : force ```Content-Disp
 * application/vnd.oasis.opendocument.graphics
 
 ## Fonts
-Security risks but there is https://github.com/khaledhosny/ots
+Security risks but there is https://github.com/khaledhosny/ots (and http://stackoverflow.com/questions/1713214/how-to-use-c-in-go )
 
 * application/font-otf
 * application/font-ttf
