@@ -1,4 +1,4 @@
-Proposal for allowed MIME type
+Proposal for allowed MIME types in Morty.
 
 ## Basic HTML
 * text/html
