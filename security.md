@@ -5,3 +5,6 @@
 ## SVG
 * https://bugzilla.mozilla.org/show_bug.cgi?id=704482 
 
+## HTTPS server
+* https://blog.bracebin.com/achieving-perfect-ssl-labs-score-with-go
+
